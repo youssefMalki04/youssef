@@ -1,7 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   // Don't change "name": it ties this code to your deployed Worker.
-  "name": "youssef",
+  "name": "youssef1",
   "main": "src/index.js",
   "compatibility_date": "2026-10-01",
 
