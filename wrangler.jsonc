@@ -15,12 +15,10 @@
   "observability": { "enabled": true },
 
   "vars": {
-    "NAME": "Your name",              // ← nickname or first name (it's public!)
-    "TAGLINE": "Your tagline here",   // ← one line about you
+    "NAME": "Youssef",
+    "TAGLINE": "Data Science & AI student",
     "EMOJI": "🚀",
-    // ← pick a number 1–83 from SWAPI people (17 doesn't exist),
-    //   e.g. 1 Luke, 4 Darth Vader, 14 Han Solo, 20 Yoda
-    "CHARACTER_ID": "1",
-    "HUB_URL": "https://arena.cf2026iscte.nobledemos.com"   // ← don't change
+    "CHARACTER_ID": "14",
+    "HUB_URL": "https://arena.cf2026iscte.nobledemos.com"
   }
 }
